@@ -31,9 +31,10 @@
 | 🗜️ | **[Archiwum](https://github.com/Carrot79PL/Archiwum)** *(v1.0.1)* | Fast native archive manager. 7z/ZIP/RAR/TAR, AES-256, RAM-disk previews that leave no traces. | [**Download**](https://github.com/Carrot79PL/Archiwum/releases/latest) |
 | 🔐 | **[Skarbiec](https://github.com/Carrot79PL/Skarbiec)** | Encrypted vault for small-business accounts and app logins. Local, AES-256-GCM. | [**Download**](https://github.com/Carrot79PL/Skarbiec/releases/latest) |
 | 🧹 | **[BlankSpace](https://github.com/Carrot79PL/BlankSpace)** *(v1.0.1)* | Secure free-space wiping and file shredder. Metal-generated random data, DoD and Gutmann levels, verification, schedule. | [**Download**](https://github.com/Carrot79PL/BlankSpace/releases/latest) |
+| 📚 | **[Comic Reader](https://github.com/Carrot79PL/ComicReader)** *(v1.0)* | Reader for comics and e-books with local translation, a 3D library and an encrypted vault. CBZ/RAR/EPUB/PDF/DOCX and more. | [**Download**](https://github.com/Carrot79PL/ComicReader/releases/latest) |
 | 📊 | **[Claude Usage Widget](https://github.com/Carrot79PL/claude-usage-widget)** | Desktop widget and report for your Claude plan limits, with forecast. Unofficial. | [**Download**](https://github.com/Carrot79PL/claude-usage-widget/releases/latest) |
 
-> **Requirements:** macOS 14+ on Apple Silicon (Skarbiec also has an Intel build; Claude Usage Widget and Archiwum need macOS 26+). Free, no accounts.
+> **Requirements:** macOS 14+ on Apple Silicon (Skarbiec also has an Intel build; Claude Usage Widget and Archiwum need macOS 26+; Comic Reader needs macOS 15+). Free, no accounts.
 >
 > **First launch on macOS:** if macOS says the app can't be verified, right-click the app → **Open** → **Open**. You only need to do this once.
 
@@ -108,6 +109,15 @@ A viewer for sensitive photos, videos and archives — medical records, document
 
 The 7-Zip experience, rebuilt as a native macOS app with a glass interface. Opens and creates 7z, ZIP, TAR.* and reads RAR/ISO and more, with AES-256 encryption, a size treemap, in-memory thumbnails and previews, duplicate finder, SHA-256 and Ed25519 signatures. Files you open from an archive live on a RAM disk that is zeroed and ejected afterwards, so nothing is left on your SSD. Finder integration: *Archiwizuj folder*, *Wypakuj tutaj*, drag files straight out of an archive.
 🇵🇱 *Szybki, natywny menedżer archiwów dla macOS ze szklanym interfejsem: 7z/ZIP/TAR/RAR, szyfrowanie AES-256, mapa rozmiarów, podgląd i miniatury tylko w pamięci, wykrywanie duplikatów, podpisy cyfrowe. Pliki otwierane z archiwum trafiają na dysk RAM, który jest zerowany po użyciu — zero śladów na dysku. Integracja z Finderem (Archiwizuj folder, Wypakuj tutaj).*
+
+## 📚 Comic Reader
+
+<p align="center">
+  <a href="https://github.com/Carrot79PL/ComicReader"><img src="https://github.com/Carrot79PL/ComicReader/raw/main/docs/covers.png" width="720" alt="Comic Reader"></a>
+</p>
+
+A native reader for comics and e-books: CBZ, CBR, 7z, EPUB, MOBI, FB2, PDF and DOC/DOCX/RTF (text books are typeset into pages). Local OCR and translation through Apple, Google or a local AI model (Ollama), a 3D library with photoreal comic books, generated covers for books that have none, batch import and an AES-256-GCM vault that keeps a copy of everything you add. Pages are unpacked to a RAM disk only.
+🇵🇱 *Czytnik komiksów i e-booków z tłumaczeniem (także lokalnym AI), biblioteką 3D, okładkami generowanymi dla książek bez okładek i zaszyfrowanym archiwum wszystkich dodanych pozycji.*
 
 ## 📊 Claude Usage Widget
 
