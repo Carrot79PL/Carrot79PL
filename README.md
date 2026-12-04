@@ -31,7 +31,7 @@
 | 🗜️ | **[Archiwum](https://github.com/Carrot79PL/Archiwum)** *(v1.0.1)* | Fast native archive manager. 7z/ZIP/RAR/TAR, AES-256, RAM-disk previews that leave no traces. | [**Download**](https://github.com/Carrot79PL/Archiwum/releases/latest) |
 | 🔐 | **[Skarbiec](https://github.com/Carrot79PL/Skarbiec)** | Encrypted vault for small-business accounts and app logins. Local, AES-256-GCM. | [**Download**](https://github.com/Carrot79PL/Skarbiec/releases/latest) |
 | 🧹 | **[BlankSpace](https://github.com/Carrot79PL/BlankSpace)** *(v1.0.1)* | Secure free-space wiping and file shredder. Metal-generated random data, DoD and Gutmann levels, verification, schedule. | [**Download**](https://github.com/Carrot79PL/BlankSpace/releases/latest) |
-| 📚 | **[Comic Reader](https://github.com/Carrot79PL/ComicReader)** *(v1.0)* | Reader for comics and e-books with local translation, a 3D library and an encrypted vault. CBZ/RAR/EPUB/PDF/DOCX and more. | [**Download**](https://github.com/Carrot79PL/ComicReader/releases/latest) |
+| 📚 | **[Comic Reader](https://github.com/Carrot79PL/ComicReader)** *(v1.1)* | Reader for comics and e-books with local translation, a 3D library and an encrypted vault. CBZ/RAR/EPUB/PDF/DOCX and more. | [**Download**](https://github.com/Carrot79PL/ComicReader/releases/latest) |
 | 📊 | **[Claude Usage Widget](https://github.com/Carrot79PL/claude-usage-widget)** | Desktop widget and report for your Claude plan limits, with forecast. Unofficial. | [**Download**](https://github.com/Carrot79PL/claude-usage-widget/releases/latest) |
 
 > **Requirements:** macOS 14+ on Apple Silicon (Skarbiec also has an Intel build; Claude Usage Widget and Archiwum need macOS 26+; Comic Reader needs macOS 15+). Free, no accounts.
@@ -116,7 +116,7 @@ The 7-Zip experience, rebuilt as a native macOS app with a glass interface. Open
   <a href="https://github.com/Carrot79PL/ComicReader"><img src="https://github.com/Carrot79PL/ComicReader/raw/main/docs/covers.png" width="720" alt="Comic Reader"></a>
 </p>
 
-A native reader for comics and e-books: CBZ, CBR, 7z, EPUB, MOBI, FB2, PDF and DOC/DOCX/RTF (text books are typeset into pages). Local OCR and translation through Apple, Google or a local AI model (Ollama), a 3D library with photoreal comic books, generated covers for books that have none, batch import and an AES-256-GCM vault that keeps a copy of everything you add. Pages are unpacked to a RAM disk only.
+A native reader for comics and e-books: CBZ, CBR, 7z, EPUB, MOBI, FB2, PDF and DOC/DOCX/RTF (text books are typeset into pages). Local OCR and translation through Apple, Google or a local AI model (Ollama), a 3D library with photoreal comic books, generated covers (15 layouts) for books that have none, batch import and an AES-256-GCM vault that keeps a copy of everything you add. Pages are unpacked to a RAM disk only.
 🇵🇱 *Czytnik komiksów i e-booków z tłumaczeniem (także lokalnym AI), biblioteką 3D, okładkami generowanymi dla książek bez okładek i zaszyfrowanym archiwum wszystkich dodanych pozycji.*
 
 ## 📊 Claude Usage Widget
